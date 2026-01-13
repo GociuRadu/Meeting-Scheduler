@@ -52,8 +52,8 @@ main.py
 ## How to Run
 ```bash
 python -m venv .venv
-source .venv/bin/activate      # Linux / macOS
-.venv\Scripts\activate         # Windows
+source .venv/bin/activate      
+.venv\Scripts\activate         
 pip install -r requirements.txt
 python -m meeting_scheduler.main
 
